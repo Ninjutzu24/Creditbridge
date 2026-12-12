@@ -2,7 +2,7 @@
 
 **Will your Erasmus courses count back home?** CreditBridge compares the courses you plan to take abroad with the ones they must replace at home, learning outcome by learning outcome, before you sign the Learning Agreement.
 
-- **Live app:** _add the production URL here_
+- **Live app:** https://preview-exof--creditbridge.amplify.app (preview environment for now)
 - **Demo video:** _add the link here_
 - **Article:** _add the Builder Center link here_
 - Built for the AWS **Amplify Your Ideas** hackathon, category `#social-good`, on **AWS Amplify Gen 3** with the **aws-amplify skill** from the Agent Toolkit for AWS ([proof](docs/agent-toolkit-proof/)).

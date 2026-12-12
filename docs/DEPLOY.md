@@ -9,6 +9,12 @@ The hackathon requires proof that the **aws-amplify skill from the Agent Toolkit
 - Node.js 24 (22.12 at least), Docker running, Git.
 - This repository pushed to your GitHub account.
 
+**Region:** the app runs in **eu-west-1 (Ireland)**, because Amplify Gen 3 is not available in eu-central-1 (Frankfurt). Make it your CLI default before deploying:
+
+```bash
+aws configure set region eu-west-1
+```
+
 ## 1. Install the skill, and record it
 
 ```bash
@@ -44,8 +50,7 @@ If `local init` changed `amplify.jsonc` (it rewrites comments), keep its version
 
 ```text
 Use the aws-amplify skill. Check my credentials, then deploy this app to the preview
-environment. Use an EU region close to Romania where Amplify Gen 3 is available
-(try eu-central-1). Wait for the backend to be created, give me the Visit URL, and
+environment in eu-west-1 (Ireland). Wait for the backend to be created, give me the Visit URL, and
 confirm the deployed page's scripts contain the backend URL.
 ```
 
