@@ -2,6 +2,10 @@
   // AWS Amplify Gen 3 app configuration. Commit this file.
   // Environment variables and secrets are NOT set here: use `aws amplifygen3 var set`.
   "name": "creditbridge",
+  "env": {
+    "preview": {},
+    "production": {}
+  },
   "deploy": {
     "install": "npm ci",
     "build": "npx @aws-amplifygen3/adapter-nextjs",
@@ -15,9 +19,5 @@
         "minPasswordLength": 8
       }
     }
-  },
-  "env": {
-    "preview": {},
-    "production": {}
   }
 }

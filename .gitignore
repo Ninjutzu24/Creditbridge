@@ -15,3 +15,5 @@ amplify.local.json
 
 .DS_Store
 coverage/
+
+/amplify.local.json
